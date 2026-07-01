@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "CommonJS",
+    "composite": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "checkJs": false,
+    "noEmitOnError": true,
+    "lib": ["ES2021"],
+    "sourceMap": true
+  },
+  "include": [
+    "index.ts",
+    "services/**/**/*",
+    "preload/**/*",
+    "settings/**/*"
+  ],
+  "exclude": ["node_modules", "dist"]
+}
